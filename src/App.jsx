@@ -67,7 +67,7 @@ function Hero() {
       <div className="hero-content">
         <div className="eyebrow">
           <span className="status-dot" aria-hidden="true"></span>
-          {profile.status} · {profile.location}
+          {profile.status} 
         </div>
 
         <h1>
@@ -102,24 +102,26 @@ function Hero() {
         </div>
       </div>
 
-      <div className="hero-art" aria-hidden="true">
-        <div className="art-note note-top">Currently building ✳</div>
+      <div className="hero-art">
+        <div className="art-note note-top" aria-hidden="true"> ✳</div>
         <div className="art-circle">
-          <div className="circle-inner">
-            <span className="circle-small">THINK</span>
-            <span className="circle-main">MAKE.</span>
-            <span className="circle-small">REPEAT.</span>
-          </div>
-          <span className="orbit orbit-one"></span>
-          <span className="orbit orbit-two"></span>
-          <span className="orbit-track">
+          <img
+            className="hero-photo"
+            src="/photo.jpg"
+            alt={`Portrait of ${profile.name}`}
+            width="330"
+            height="330"
+          />
+          <span className="orbit orbit-one" aria-hidden="true"></span>
+          <span className="orbit orbit-two" aria-hidden="true"></span>
+          <span className="orbit-track" aria-hidden="true">
             <span className="orbit-dot"></span>
           </span>
         </div>
-        <div className="art-note note-bottom">
-          <span>Curious by default</span>
+        <div className="art-note note-bottom" aria-hidden="true">
+          <span>✳</span>
         </div>
-        <div className="art-sticker">✳</div>
+        <div className="art-sticker" aria-hidden="true">✳</div>
       </div>
 
       <a href="#about" className="scroll-indicator">

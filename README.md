@@ -2,7 +2,7 @@
 
 A responsive personal portfolio built with React and Vite, with dark and light mode and a working contact form.
 
-**Live site:** https://your-site.vercel.app
+**Live site:** https://future-fs-01-kappa-eosin.vercel.app
 
 ![Screenshot](./screenshot.png)
 
@@ -22,7 +22,7 @@ React, Vite, CSS (custom properties), Formspree
 ## Getting Started
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
+git clone https://github.com/niabinugeorge/FUTURE_FS_01
 cd YOUR-REPO
 npm install
 cp .env.example .env      # on Windows PowerShell: copy .env.example .env
@@ -35,7 +35,7 @@ Then add your Formspree endpoint to `.env`.
 
 | Name | Description |
 |------|-------------|
-| `VITE_FORM_ENDPOINT` | Your Formspree form URL, e.g. `https://formspree.io/f/xxxxxxxx` |
+| `VITE_FORM_ENDPOINT` | Your Formspree form URL, e.g. `https://formspree.io/f/xwlbowgo` |
 
 ## Deployment
 

@@ -9,7 +9,7 @@ export const profile = {
   location: "Chennai, India",
   status: "Exploring ideas. Building things. Staying curious.", // adjust to what you are actually looking for
   intro:
-    "I'm Nia, a CS student at SRM interested in technology, creative problem-solving, and thoughtful design. Always curious to explore new ideas through projects, research, and collaboration",
+    "I'm Nia Binu George, a CS student at SRM interested in technology, creative problem-solving, and thoughtful design. Always curious to explore new ideas through projects, research, and collaboration",
 };
 
 export const navItems = [
